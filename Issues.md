@@ -6,7 +6,7 @@ This page tracks known issues with the Link in Bio project. If you encounter a p
 
 ### 1. **Dark Mode Default Not Working**
    - **Issue:** The dark mode, which is set as the default, is not functioning properly 
-   - **Status:** This issue is under investigation and will be resolved in an upcoming update.
+   - **Status:** Issue has been fixed
 
 ## Reporting New Issues
 
