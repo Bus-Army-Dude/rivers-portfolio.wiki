@@ -1,0 +1,23 @@
+# 📋 Table of Contents
+
+- [Home](Home)
+- [Rules and Guidelines](Rules-and-Guidelines)
+- [Features](Features)
+- [Release Notes](Release-Notes)
+- [Copyright](Copyright)
+- [Contact](Contact)
+- [Issues](Issues)
+
+---
+
+## 📨 Get in Touch
+
+- **Email**: [busarmydude@gmail.com](mailto:busarmydude@gmail.com)
+- **GitHub**: [Bus Army Dude GitHub](https://github.com/Bus-Army-Dude/bus-army-dude/issues)
+
+---
+
+## ⚙️ More Information
+
+- [View License](Copyright)
+- [Feedback or Suggestions](Contact)
