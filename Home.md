@@ -5,7 +5,7 @@ This is the official Link in Bio page. Here you can find links to all important 
 - [Rules and Guidelines](Rules-and-Guidelines)
 - [Features](Features)
 - [Release Notes](Release-Notes)
-- [Copyright](Copyright)
+- [Copyright](Copyright Notice)
 - [Contact](Contact)
 - [Issues](Issues)
 
