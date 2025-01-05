@@ -15,6 +15,8 @@ This project is licensed under the [Proprietary License](Copyright-Notice). All 
 - [Copyright](Copyright-Notice)
 - [Contact](Contact)
 - [Issues](Issues)
+- [Coming Soon](Coming-Soon)
+
 
 ---
 
