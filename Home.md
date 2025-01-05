@@ -8,6 +8,7 @@ This is the official Link in Bio page. Here you can find links to all important 
 - [Copyright](Copyright-Notice)
 - [Contact](Contact)
 - [Issues](Issues)
+- [Coming Soon](Coming-Soon)
 
 Feel free to explore and learn more about this project.
 
