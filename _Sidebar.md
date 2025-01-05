@@ -7,7 +7,7 @@
 - [Copyright](Copyright-Notice)
 - [Contact](Contact)
 - [Issues](Issues)
-- [Coming Soon] (Coming-Soon)
+- [Coming Soon](Coming-Soon)
 
 ---
 
