@@ -45,12 +45,6 @@
 
 ---
 
-## 📜 License
-
-This project is licensed under the [Proprietary License](Copyright). All rights are reserved by Bus Army Dude.
-
----
-
 © 2025 Bus Army Dude. All rights reserved.
 
 ---
