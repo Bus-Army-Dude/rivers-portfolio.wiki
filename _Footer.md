@@ -2,7 +2,7 @@
 
 ## 📜 License
 
-This project is licensed under the [Proprietary License](Copyright). All rights are reserved by Bus Army Dude.
+This project is licensed under the [Proprietary License](Copyright-Notice). All rights are reserved by Bus Army Dude.
 
 ---
 
