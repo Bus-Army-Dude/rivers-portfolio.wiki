@@ -3,7 +3,9 @@
 We're constantly working on new features to improve your experience. Stay tuned for exciting updates!
 
 - **New Features in Development**: We’re actively planning and designing new features that will bring even more functionality to the website.
+
 - **User Feedback**: We are listening to your suggestions! Keep an eye out for updates based on your feedback.
+
 - **Surprise Announcements**: You never know what’s coming next. Be sure to follow us for the latest news!
 
 Stay tuned for more details as we continue to improve and innovate!
