@@ -1,16 +1,12 @@
 # 🛠️ Coming Soon
 
-## Upcoming Features
-We are working on adding detailed documentation, guides, and resources to this Wiki. Here's a glimpse of what's coming in v1.6.0:
+We're constantly working on new features to improve your experience. Stay tuned for exciting updates!
 
-## Instagram Shoutouts 
-* Similar to TikTok Creator Shoutouts, users can see highlighted Instagram creators.
-* Profile Picture, Username with or without checkmark, name, Bio, Followers, Button to page
+- **New Features in Development**: We’re actively planning and designing new features that will bring even more functionality to the website.
+- **User Feedback**: We are listening to your suggestions! Keep an eye out for updates based on your feedback.
+- **Surprise Announcements**: You never know what’s coming next. Be sure to follow us for the latest news!
 
-## YouTube Shoutouts 
-* Similar to TikTok & Instagram Creator Shoutouts, users can see highlighted YouTube creators.
-* Profile Picture, Username with or without checkmark, name, Bio, Subscribers, Button to page
-
+Stay tuned for more details as we continue to improve and innovate!
 
 ## Follow Us
 Stay updated by following us:
@@ -21,4 +17,4 @@ We are planning to go live with the full Wiki on **1/25/2025**. Stay tuned!
 
 ---
 
-_Last Updated: 01/5/2025 at 6:49 PM EST_
+_Last Updated: 01/6/2025 at 11:18 AM EST_
