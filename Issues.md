@@ -12,8 +12,9 @@ This page tracks known issues with the Link in Bio project. If you encounter a p
 
 If you find a bug or problem that is not listed here, please report it via the following method:
 
-- **GitHub Issues**: [https://github.com/Bus-Army-Dude/bus-army-dude/issues](https://github.com/Bus-Army-Dude/bus-army-dude/issues)
+- **Google Forms Bug Report Form**: [https://forms.gle/yMELRDxB7jsLF2xi7](https://forms.gle/yMELRDxB7jsLF2xi7)
 - **Email**: [mailto:busarmydude@gmail.com](busarmydude@gmail.com)
+- **Google Forms Feedback and Suggestions Form**: [https://forms.gle/4n2UyC1JSJobPPpy5](https://forms.gle/4n2UyC1JSJobPPpy5)
 
 Thank you for helping us improve the project!
 
