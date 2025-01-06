@@ -11,7 +11,7 @@ This page tracks known issues with the Link in Bio project. If you encounter a p
 ### 2. **Last Updated for the Instagram Accounts not showing up**
    - **Issue:** The last updated, which is supposed to be displayed under the Instagram Creator 
      Shoutouts, is not showing up properly 
-   - **Status:** In Progress for v1.6.1
+   - **Status:** Issue has been fixed
 
 ## Reporting New Issues
 
