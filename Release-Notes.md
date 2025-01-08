@@ -1,5 +1,72 @@
 # Release Notes
 
+### v1.7.0 - Initial Rollout
+
+## New Feature: Random Fun Facts or Quotes
+- **What Changed:**
+  - A new section displaying random fun facts or motivational quotes has been added to the website. These change periodically or upon page load.
+  
+- **Reason:**
+  - This feature was introduced to provide users with interesting and inspiring content, enhancing the overall user experience.
+  
+- **Impact:**
+  - Users will now be greeted with a rotating selection of fun facts or quotes, making the website more engaging and dynamic.
+  
+- **How It Works:**
+  - The content will rotate randomly or refresh each time the page is loaded. New facts or quotes will be added to keep the content fresh.
+
+---
+
+### v1.8.0 - Mid-Level Expansion
+
+## New Feature: Easter Eggs / Hidden Features
+- **What Changed:**
+  - Hidden features or "Easter eggs" have been embedded throughout the website. These can be discovered by users through interaction, such as clicking specific elements or uncovering hidden links.
+  
+- **Reason:**
+  - Easter eggs are a fun way to surprise and engage users, offering them unique, rewarding experiences on the website.
+  
+- **Impact:**
+  - Users will enjoy exploring the site for these surprises, which can include hidden messages or fun interactions.
+  
+- **How It Works:**
+  - Easter eggs are triggered by specific user actions or events on the site, such as clicking certain buttons or accessing specific hidden pages.
+
+---
+
+### v1.9.0 - User Engagement Expansion
+
+## New Feature: Customizable Widgets
+- **What Changed:**
+  - Users can now customize certain sections of the website, such as the countdown, social media links, and shoutouts. They can move, resize, or hide widgets according to their preferences.
+  
+- **Reason:**
+  - Customizable widgets allow users to tailor the layout and content to better suit their individual needs and preferences, creating a more personalized browsing experience.
+  
+- **Impact:**
+  - Users will have the flexibility to adjust certain website elements, creating a dynamic and unique layout that suits their style.
+  
+- **How It Works:**
+  - Users can interact with a settings interface to adjust the positioning, size, and visibility of the widgets. Preferences are saved locally, ensuring a consistent experience.
+
+---
+
+### v1.10.0 - Final Features Before Major Update
+
+## New Feature: Randomized Theme Colors
+- **What Changed:**
+  - The website’s color scheme now features randomized themes that change each time the page is loaded.
+  
+- **Reason:**
+  - This was introduced to add variety and surprise to the website’s appearance, enhancing the aesthetic and keeping the user experience fresh.
+  
+- **Impact:**
+  - Each page visit will provide a new color scheme, preventing the website from feeling monotonous while keeping it visually appealing.
+  
+- **How It Works:**
+  - The page loads with a random color palette selected from a pre-defined set of themes. This feature is automated and does not require user input.
+
+
 Version 1.6.0 (January 6, 2025)
 ## **Bug Fix:** Dark Mode Default Issue
 
