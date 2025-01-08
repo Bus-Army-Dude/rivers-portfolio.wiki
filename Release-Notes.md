@@ -65,7 +65,7 @@
   
 - **How It Works:**
   - The page loads with a random color palette selected from a pre-defined set of themes. This feature is automated and does not require user input.
-
+---
 
 Version 1.6.0 (January 6, 2025)
 ## **Bug Fix:** Dark Mode Default Issue
