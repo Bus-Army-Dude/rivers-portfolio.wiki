@@ -1,70 +1,80 @@
 # Release Notes
+# Version 1.7.0 Release Notes
 
-### v1.7.0 - Initial Rollout
+## New Features and Improvements
 
-## New Feature: Random Fun Facts or Quotes
-- **What Changed:**
-  - A new section displaying random fun facts or motivational quotes has been added to the website. These change periodically or upon page load.
-  
-- **Reason:**
-  - This feature was introduced to provide users with interesting and inspiring content, enhancing the overall user experience.
-  
-- **Impact:**
-  - Users will now be greeted with a rotating selection of fun facts or quotes, making the website more engaging and dynamic.
-  
-- **How It Works:**
-  - The content will rotate randomly or refresh each time the page is loaded. New facts or quotes will be added to keep the content fresh.
+### AI-Based Security Enhancements
 
----
+- **Screenshot Prevention (Blur Effect)**
+  - **What Changed**: Implemented a mechanism that detects screenshot attempts and applies a blur effect across the entire page.
+  - **Reason**: To prevent users from capturing sensitive or copyrighted content by taking screenshots.
+  - **Impact**: Users attempting to take a screenshot will see the page blurred, effectively preventing them from saving an image of the content.
+  - **How It Works**: When a screenshot is detected (using PrintScreen or certain touch gestures), the page is blurred for a set duration, preventing clear capture.
 
-### v1.8.0 - Mid-Level Expansion
+- **Prevent Media Saving (Images/Videos)**
+  - **What Changed**: Disabled right-click, touch drag actions, and saved image/video behavior across all devices.
+  - **Reason**: To stop users from saving images, videos, or any media content from your website.
+  - **Impact**: Users will no longer be able to download or right-click on media files (images/videos) to save them.
+  - **How It Works**: Disabling right-click interactions, touch gestures (such as long press on touch devices), and disabling drag functionality prevents users from saving or downloading media directly.
 
-## New Feature: Easter Eggs / Hidden Features
-- **What Changed:**
-  - Hidden features or "Easter eggs" have been embedded throughout the website. These can be discovered by users through interaction, such as clicking specific elements or uncovering hidden links.
-  
-- **Reason:**
-  - Easter eggs are a fun way to surprise and engage users, offering them unique, rewarding experiences on the website.
-  
-- **Impact:**
-  - Users will enjoy exploring the site for these surprises, which can include hidden messages or fun interactions.
-  
-- **How It Works:**
-  - Easter eggs are triggered by specific user actions or events on the site, such as clicking certain buttons or accessing specific hidden pages.
+- **Text Copying and Selection Disabled**
+  - **What Changed**: Disabled text selection, cutting, copying, and pasting functionality across the site.
+  - **Reason**: To prevent users from copying and pasting your content elsewhere.
+  - **Impact**: Content cannot be copied or selected, preserving its integrity and preventing unauthorized reuse.
+  - **How It Works**: CSS and JavaScript prevent text from being selected, copied, or pasted, ensuring that the content remains protected.
 
----
+- **Prevent Printing**
+  - **What Changed**: Disabled the ability to print the page.
+  - **Reason**: To prevent users from printing content directly from the website.
+  - **Impact**: Users cannot print the page using print functions (Ctrl+P, right-click > Print).
+  - **How It Works**: The print functionality is disabled via CSS and JavaScript, ensuring that users are unable to print the website's content.
 
-### v1.9.0 - User Engagement Expansion
+- **Prevent Screenshot (Using PrintScreen Key)**
+  - **What Changed**: Prevents users from using the PrintScreen or similar keys to take screenshots.
+  - **Reason**: To ensure content protection even during screenshot attempts using keyboard shortcuts.
+  - **Impact**: PrintScreen key presses and similar screenshot functions are disabled, protecting the website’s content.
+  - **How It Works**: JavaScript listens for the PrintScreen key press and blocks its functionality.
 
-## New Feature: Customizable Widgets
-- **What Changed:**
-  - Users can now customize certain sections of the website, such as the countdown, social media links, and shoutouts. They can move, resize, or hide widgets according to their preferences.
-  
-- **Reason:**
-  - Customizable widgets allow users to tailor the layout and content to better suit their individual needs and preferences, creating a more personalized browsing experience.
-  
-- **Impact:**
-  - Users will have the flexibility to adjust certain website elements, creating a dynamic and unique layout that suits their style.
-  
-- **How It Works:**
-  - Users can interact with a settings interface to adjust the positioning, size, and visibility of the widgets. Preferences are saved locally, ensuring a consistent experience.
+- **Disable Right-Click Menu**
+  - **What Changed**: Completely disabled the right-click menu functionality on the site.
+  - **Reason**: To prevent users from accessing context menus and performing actions like saving images or copying content.
+  - **Impact**: Right-clicking is disabled, stopping users from interacting with elements through the context menu.
+  - **How It Works**: JavaScript intercepts right-click events and prevents the default behavior from occurring.
 
----
+- **Disable Dragging Images**
+  - **What Changed**: Disabled dragging of images to prevent users from saving them by dragging.
+  - **Reason**: To ensure media content remains protected and cannot be dragged and dropped for downloading.
+  - **Impact**: Users will not be able to drag images, preventing easy saving.
+  - **How It Works**: JavaScript disables drag-and-drop functionality for all images across the site.
 
-### v1.10.0 - Final Features Before Major Update
+- **Prevent Media (Images/Videos) from Being Clicked**
+  - **What Changed**: Blocked the ability to click on media files (images/videos).
+  - **Reason**: To prevent users from interacting with media and downloading them via browser methods.
+  - **Impact**: Media cannot be clicked to open in a larger view or saved.
+  - **How It Works**: JavaScript disables click events on media files, preventing users from opening them in separate tabs or saving them.
 
-## New Feature: Randomized Theme Colors
-- **What Changed:**
-  - The website’s color scheme now features randomized themes that change each time the page is loaded.
-  
-- **Reason:**
-  - This was introduced to add variety and surprise to the website’s appearance, enhancing the aesthetic and keeping the user experience fresh.
-  
-- **Impact:**
-  - Each page visit will provide a new color scheme, preventing the website from feeling monotonous while keeping it visually appealing.
-  
-- **How It Works:**
-  - The page loads with a random color palette selected from a pre-defined set of themes. This feature is automated and does not require user input.
+### General Enhancements
+
+- **Improved Mobile Compatibility**  
+  - **What Changed**: Fixed scrolling issues on mobile devices.
+  - **Reason**: To improve mobile browsing experience.
+  - **Impact**: Users can now scroll freely on mobile devices without restrictions.
+  - **How It Works**: Adjusted CSS and JavaScript to ensure the page remains scrollable across all mobile platforms.
+
+- **Optimized Performance**  
+  - **What Changed**: Enhanced the performance of AI features to ensure smoother interactions.
+  - **Reason**: To reduce lag and ensure the security features work efficiently across all devices.
+  - **Impact**: The page should load faster, and the AI features should run more seamlessly without noticeable delays.
+  - **How It Works**: Optimized the JavaScript code, reducing unnecessary overhead and improving processing time for security features.
+
+### Bug Fixes
+
+- **Fixed Scroll Lock on Mobile**  
+  - **What Changed**: Addressed the issue where scrolling was restricted on mobile devices.
+  - **Reason**: To resolve scrolling issues that affected mobile users.
+  - **Impact**: Users can now scroll through the page on mobile without any issues.
+  - **How It Works**: Adjusted event listeners and removed conflicting styles to ensure proper scroll behavior on mobile devices.
+
 ---
 
 Version 1.6.0 (January 6, 2025)
