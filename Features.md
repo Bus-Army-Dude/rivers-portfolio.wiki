@@ -48,11 +48,6 @@ Link in Bio offers various features to help organize your content and create a s
 - **Reason:** To offer authoritative health information directly from recognized institutes.  
 - **Impact:** Users benefit from medically sound information about mental health and neurological disorders.
 
-### TikTok Creator Shoutouts  
-- **What Changed:** A new section for TikTok creator shoutouts displaying profile images, usernames, and follower counts with a link to the creator's TikTok.  
-- **Reason:** To highlight TikTok creators and make their accounts discoverable.  
-- **Impact:** Users can follow TikTok creators easily through the direct links provided.
-
 ### Content Protection  
 - **What Changed:** Enhanced content protection, including image security and measures to prevent copying and unauthorized use of text and media.  
 - **Reason:** To protect the website’s content from being copied or used without permission.  
@@ -72,12 +67,6 @@ Link in Bio offers various features to help organize your content and create a s
 - **What Changed:** A selection management system to better control the content displayed on the website.  
 - **Reason:** To allow for more dynamic content display management.  
 - **Impact:** The website owner has greater flexibility in controlling the displayed content, ensuring relevance and engagement.
-
-### Last Updated Feature for TikTok Followers Count  
-- **What Changed:** A “Last Updated” feature added to TikTok creator shoutouts to indicate when follower counts were last updated.  
-- **Reason:** To provide transparency regarding when the follower data was refreshed.  
-- **How It Works:** The timestamp is updated manually by the owner and shows in the local timezone.  
-- **Impact:** Users know when the TikTok follower count was last updated, ensuring they receive accurate information.
 
 
 [Back to Home](Home)
