@@ -1,4 +1,42 @@
 # Release Notes
+# Version 1.8.0 Release Notes
+
+## New Features and Improvements
+
+### Creator Shoutouts Enhancements
+
+- **RedNote Creator Shoutouts**
+  - **What Changed**: Added support for RedNote Creator Shoutouts. Users can now view RedNote creators along with their fan count.
+  - **Reason**: To expand creator shoutouts to include RedNote creators.
+  - **Impact**: RedNote creators are now featured above Instagram Shoutouts.
+  - **How It Works**: The RedNote creator list displays creator names along with their fan count, and a verification checkmark appears next to their username.
+
+- **Verification Checkmark**
+  - **What Changed**: Added a custom verification checkmark for RedNote creators, displayed next to their username.
+  - **Reason**: To provide a way to distinguish verified RedNote creators.
+  - **Impact**: A custom verification checkmark (rednotecheck.png) is now visible next to the usernames of verified RedNote creators.
+  - **How It Works**: The verification checkmark is added dynamically next to the username of each verified RedNote creator.
+
+- **Instagram and YouTube Enhancements**
+  - **What Changed**: Added follower count for Instagram and subscriber count for YouTube on the Creator Shoutouts page.
+  - **Reason**: To display more detailed information about each creator.
+  - **Impact**: Instagram follower counts and YouTube subscriber counts are now visible next to each creator's name.
+  - **How It Works**: The follower and subscriber counts are fetched dynamically and displayed next to each respective platform's creator.
+
+- **Profile Pictures**
+  - **What Changed**: Added profile pictures for Instagram and YouTube creators on the Creator Shoutouts page.
+  - **Reason**: To provide more visual appeal and identity for creators.
+  - **Impact**: Creators' profile pictures now appear beside their names, adding a personal touch.
+  - **How It Works**: Profile pictures are fetched from Instagram and YouTube API or provided by the user.
+
+### General Enhancements
+
+- **Improved Shoutouts Page Layout**
+  - **What Changed**: Enhanced the layout of the Creator Shoutouts page to better organize content and display profile information.
+  - **Reason**: To make the Creator Shoutouts page more organized and user-friendly.
+  - **Impact**: The layout is now cleaner and more intuitive, with clear sections for each platform's shoutouts.
+  - **How It Works**: Adjusted CSS and layout structure for improved content grouping and readability.
+---
 # Version 1.7.0 Release Notes
 
 ## New Features and Improvements
