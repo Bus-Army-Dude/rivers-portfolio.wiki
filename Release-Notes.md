@@ -1,4 +1,117 @@
 # Release Notes
+
+## Version 1.9.0 Release Notes
+
+### Added
+
+#### 1. **Current President Section**
+   - **What Changed**: 
+     - A new section has been added to the website that displays the current president of the United States. 
+     - The section includes the president's name, birthdate, party affiliation (e.g., Republican or Democratic), the president's term in office, the current vice president (JD Vance), the president’s height, and an image.
+   - **Reason**: 
+     - The goal is to inform users about the current political figurehead in the U.S., providing essential political information directly on the website.
+   - **Impact**: 
+     - This update ensures users have easy access to key political information. It can be beneficial for users who want to stay up-to-date on the political environment.
+   - **How It Works**: 
+     - The section is static and manually updated. The content is coded in HTML and is displayed on the website with an image and text about the current president. In the current version, Donald J. Trump is shown, and his details are hardcoded into the website. This will be updated as needed.
+
+#### 2. **Cookies Notification**
+   - **What Changed**: 
+     - A notification now appears on the bottom of the website informing users that cookies are in use on the site.
+   - **Reason**: 
+     - This feature was added to comply with international privacy laws and to inform users that cookies are being used to track activity and store data.
+   - **Impact**: 
+     - Users will now be properly informed about the cookies being used on the site, which is a necessary step for complying with data protection laws.
+   - **How It Works**: 
+     - The notification appears at the bottom of the page when users first visit the site. Users can click an "Accept" button to dismiss the notification. Once accepted, the message will not reappear unless the user clears their cookies.
+
+#### 3. **Return to Top Button**
+   - **What Changed**: 
+     - A floating "Return to Top" button has been added to the page, allowing users to quickly scroll back to the top of long pages.
+   - **Reason**: 
+     - To improve the user experience, especially on pages with a lot of content. It provides a quick and easy way to navigate back to the top of the page.
+   - **Impact**: 
+     - This feature enhances usability by offering users an easy way to navigate long pages without manually scrolling. It ensures users can quickly move around the page and access any top-of-page content, such as navigation or important information.
+   - **How It Works**: 
+     - The button appears when the user scrolls down a certain amount of the page. When clicked, the page smoothly scrolls back to the top. The button disappears when the user is at the top of the page and reappears once they scroll down.
+
+#### 4. **Live Weather Based on User's Location**
+   - **What Changed**: 
+     - The website now shows live weather data based on the user's location (detected via IP address or GPS).
+   - **Reason**: 
+     - To provide users with real-time, localized weather information directly on the website, ensuring users are informed about their current weather conditions.
+   - **Impact**: 
+     - Users are presented with weather data that is highly relevant to them, enhancing the website’s usefulness and engagement by providing real-time, localized content.
+   - **How It Works**: 
+     - The weather is fetched via a third-party weather API. The website detects the user’s location (using IP or GPS) and sends this information to the API, which returns the weather details. These details, such as temperature, humidity, and weather conditions (e.g., sunny, rainy), are displayed on the website.
+
+#### 5. **Page Loading Animation**
+   - **What Changed**: 
+     - A loading animation was added to the website, which appears whenever a page is loading.
+   - **Reason**: 
+     - To improve the user experience by giving visual feedback during page loads, reassuring users that the website is actively loading.
+   - **Impact**: 
+     - The animation keeps users engaged and informed that the page is loading. It reduces the chance of users thinking the website is not responding or frozen.
+   - **How It Works**: 
+     - When the page starts loading, a spinner or other loading animation is displayed. Once the page content has fully loaded, the animation disappears.
+
+### Removed
+
+#### 1. **RedNote Creator Shoutout Section**
+   - **What Changed**: 
+     - The RedNote Creator Shoutout section was removed from the website.
+   - **Reason**: 
+     - This section was removed because it was no longer necessary or relevant to the overall purpose of the website. It was decided to streamline the content and remove features that were not adding significant value to the user experience.
+   - **Impact**: 
+     - The removal of the section simplifies the layout, reducing clutter and making the website easier to navigate. It helps focus on the most important content.
+   - **How It Works**: 
+     - The HTML, CSS, and JavaScript related to the RedNote Creator Shoutout section were deleted, effectively removing the section from the website. Any references to it in the code were also removed, ensuring it no longer exists on the site.
+
+### General Enhancements
+
+#### 1. **Smooth Return to Top Button Transition**
+   - **What Changed**: 
+     - The behavior of the "Return to Top" button was enhanced with smooth scrolling.
+   - **Reason**: 
+     - To improve the visual experience, a smooth scrolling effect was added when users click the button. This makes the transition less jarring and provides a more polished experience.
+   - **Impact**: 
+     - This enhancement makes the return-to-top interaction smoother and more visually appealing, improving overall user satisfaction.
+   - **How It Works**: 
+     - The page scrolls smoothly to the top rather than instantly jumping, thanks to the addition of a CSS transition property. The behavior was tested and tweaked to ensure a smooth user experience.
+
+#### 2. **Smoother Page Refreshes Every Five Minutes**
+   - **What Changed**: 
+     - The page refresh process was optimized to ensure smoother transitions when the page automatically refreshes every five minutes.
+   - **Reason**: 
+     - Previous versions had noticeable delays and issues with page reloads. This optimization was done to make the page refresh less disruptive and to improve user experience during automatic refreshes.
+   - **Impact**: 
+     - Users will experience a more seamless and smooth transition when the page reloads, without the awkward delays or flashing that previously occurred.
+   - **How It Works**: 
+     - The JavaScript was updated to handle page refreshes more efficiently. The content loads faster, and any elements that are dynamically updated will do so more smoothly.
+
+### Bug Fixes
+
+#### 1. **Screen Flickering on Page Refresh**
+   - **What Changed**: 
+     - A bug that caused the screen to flicker white whenever the page was refreshed has been fixed.
+   - **Reason**: 
+     - The flickering issue created a poor user experience, especially for users visiting the site repeatedly or refreshing the page.
+   - **Impact**: 
+     - The fix ensures that the page refreshes without any noticeable flicker, creating a smoother experience for users.
+   - **How It Works**: 
+     - I updated the JavaScript to handle the page load in a more efficient manner, preventing any abrupt visual changes such as flickering during page refreshes.
+
+#### 2. **Page Refresh Skipping Numbers**
+   - **What Changed**: 
+     - A bug where the page would skip numbers during refreshes was fixed, causing content to not display in order.
+   - **Reason**: 
+     - This bug was negatively affecting the smoothness of the page refresh and was distracting to users interacting with the page's dynamic content.
+   - **Impact**: 
+     - The page now reloads and displays all elements in the correct order, creating a smoother user experience.
+   - **How It Works**: 
+     - I optimized the JavaScript to ensure content loads sequentially and that dynamic content is properly ordered. The issue was traced back to the page refresh handling, which was fixed by adjusting the logic responsible for rendering dynamic elements.
+
+---
 # Version 1.8.0 Release Notes
 
 ## New Features and Improvements
