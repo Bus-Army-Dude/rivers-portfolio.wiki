@@ -7,11 +7,6 @@ Link in Bio offers various features to help organize your content and create a s
 - **Reason:** To provide a consistent, modern, and visually pleasing user experience.  
 - **Impact:** Users now experience the website in dark mode at all times, improving readability and reducing eye strain in low-light conditions.
 
-### RedNote Creator Shoutouts  
-- **What Changed:** RedNote creator shoutouts show profile information, including the profile image, username, verified checkmark, bio, fan count, and a button linking to the RedNote account.  
-- **Reason:** To promote and spotlight selected RedNote creators.  
-- **Impact:** Users can follow RedNote creators directly from the website, while the feature is managed and updated exclusively by the owner through GitHub.
-
 ### Instagram Creator Shoutouts  
 - **What Changed:** Instagram creator shoutouts show profile information, including the profile image, username, verified checkmark, bio, follower count, and a button linking to the Instagram account.  
 - **Reason:** To promote and spotlight selected Instagram creators.  
