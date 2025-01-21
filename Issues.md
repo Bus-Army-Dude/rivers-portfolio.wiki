@@ -4,12 +4,12 @@ This page tracks known issues with the Link in Bio project. If you encounter a p
 
 ## Known Issue
 
-### 1. **Dark Mode Default Not Working**
-   - **Issue:** The dark mode, which is set as the default, is not functioning properly 
+### 1. **Screen Flickering on Page Refresh**
+   - **Issue:** A bug that caused the screen to flicker white whenever the page was refreshed has been fixed.
    - **Status:** Issue has been fixed
 
-### 2. **Last Updated for the Instagram Accounts not showing up**
-   - **Issue:** The last updated, which is supposed to be displayed under the Instagram Creator 
+### 2. **Page Refresh Skipping Numbers**
+   - **Issue:** A bug where the page would skip numbers during refreshes was fixed, causing content to not display in order.
      Shoutouts, is not showing up properly 
    - **Status:** Issue has been fixed
 
