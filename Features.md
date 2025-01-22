@@ -1,7 +1,7 @@
 # Website Features
 
 ## 1. Link in Bio Website
-- Displays links to various platforms such as Instagram, YouTube, TikTok, and RedNote.
+- Displays links to various platforms such as Instagram, YouTube, TikTok.
 - Sections for **Creator Shoutouts** from different platforms:
   - Instagram Creator Shoutouts
   - YouTube Creator Shoutouts
