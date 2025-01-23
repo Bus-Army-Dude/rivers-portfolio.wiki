@@ -1,5 +1,48 @@
 # Release Notes
 
+# v1.10.1 Release Notes
+
+## What Changed
+
+### 1. Current Day Highlighting in Calendar
+- **Added:** A feature to automatically highlight the current day in the calendar based on the user's local timezone.
+- **Reason:** To improve user experience by providing a visual cue of the current date.
+- **Impact:** Users can easily identify the current day in the calendar.
+- **How it works:** The current day is highlighted with a distinct style, and the calendar updates based on the user’s timezone.
+
+### 2. Enhanced Event Modal
+- **Added:** Refined the design and functionality of the event modal for better interaction and presentation.
+- **Reason:** To provide users with a cleaner and more accessible way to view event details.
+- **Impact:** Users can now view event details in a more streamlined and visually appealing modal.
+- **How it works:** The event modal has been styled with improved typography, contrast, and spacing for better readability.
+
+### 3. Calendar Event Indicators
+- **Improved:** The event indicators now appear more clearly on the calendar days, making it easier for users to spot dates with events.
+- **Reason:** To ensure event indicators are more visible and easier to identify at a glance.
+- **Impact:** Event indicators are now more distinct and noticeable, improving navigation.
+
+### 4. Theme Consistency Across Sections
+- **Changed:** All sections of the website were updated to match the existing theme, ensuring consistency in design elements like colors, buttons, and fonts.
+- **Reason:** To create a more cohesive look and feel across the website.
+- **Impact:** All sections, including the FAQ, event calendar, and modals, now reflect the unified website theme for a more polished user experience.
+- **How it works:** The visual style for buttons, headers, modals, and other UI elements was updated to align with the site's established dark mode and aesthetic.
+
+## Bugs Encountered
+
+1. **Event Indicator Display Issue**
+   - **Issue:** Event indicators were not always appearing on the correct days in the calendar.
+   - **Fix:** Fixed the logic for adding event indicators to ensure they are placed correctly on the calendar days.
+
+2. **Calendar Navigation Issue**
+   - **Issue:** When navigating between months, the event modal sometimes failed to show events correctly.
+   - **Fix:** Ensured that the event modal always displays the correct event when navigating between months.
+
+3. **Mobile Display Issue**
+   - **Issue:** The calendar layout wasn't fully responsive on smaller screens, causing misalignment of the day cells.
+   - **Fix:** Adjustments were made to ensure the calendar layout is fully responsive across all screen sizes, especially on mobile.
+
+---
+
 # v1.10.0 Release Notes
 
 ## What Changed
