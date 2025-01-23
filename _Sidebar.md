@@ -8,6 +8,7 @@
 - [Contact](Contact)
 - [Issues](Issues)
 - [Coming Soon](Coming-Soon)
+- [Version Numbers Explained](Version-Numbers-EX)
 
 ---
 
