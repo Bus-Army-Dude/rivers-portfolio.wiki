@@ -5,14 +5,13 @@
 - Sections for **Creator Shoutouts** from different platforms:
   - Instagram Creator Shoutouts
   - YouTube Creator Shoutouts
-  - TikTok Creator Shoutouts 
+  - TikTok Creator Shoutouts
 
 ## 2. Creator Shoutouts Features
 - Displays profile pictures, names, verification checkmarks, follower/subscriber counts.
 - Organized into sections for each platform.
 - **Custom verification badges**:
   - Instagram, TikTok & YouTube have custom uploaded checkmarks.
- 
 
 ## 3. Latest TikTok Video Section
 - Embeds the latest TikTok video using TikTok’s embed code.
@@ -65,5 +64,12 @@
 ## 15. Cookies Agreement
 - A pop-up displays a cookies agreement.
 
+## 16. FAQ Section
+- A FAQ (Frequently Asked Questions) section answering common queries about the website, content, or technical details.
+- Helps users find answers to common questions quickly.
+
+## 17. Event Calendar for Live Streams and Updates
+- Displays important dates for live streams, events, and website updates.
+- Includes details such as time, date, and links to the events.
 
 [Back to Home](Home)
