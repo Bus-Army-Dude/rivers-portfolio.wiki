@@ -1,5 +1,35 @@
 # Release Notes
 
+# v1.10.0 Release Notes
+
+## What Changed
+
+### 1. FAQ Section
+- **Added:** A dedicated FAQ section addressing common questions about the website, content, and technical details.
+- **Reason:** To provide visitors with quick answers to frequently asked questions, reducing the need for direct support.
+- **Impact:** Visitors can now find solutions to common questions without leaving the site.
+- **How it works:** A static page with a list of questions and answers. Each answer expands when a question is clicked.
+
+### 2. Event Calendar for Live Streams and Updates
+- **Added:** A dynamic event calendar displaying important dates for live streams, events, and website updates. Includes details such as time, date, and links to the events.
+- **Reason:** To keep users informed about upcoming events and ensure they are aware of key dates.
+- **Impact:** Users have a clear overview of upcoming events and can plan accordingly.
+- **How it works:** A calendar that dynamically loads events with details. Users can click on a date to view event information in a modal pop-up.
+
+## Bugs Encountered
+
+1. **Calendar Display Bug**
+   - **Issue:** When the page reloads, users only see the navigation buttons (Previous/Next) and the days of the week, but the actual days and events are not displayed until users click on the Previous or Next buttons.
+   - **Fix:** The initial calendar load was corrected so that the full calendar displays upon page load without user interaction.
+
+2. **Mobile Responsiveness**
+   - **Issue:** The days of the week were getting cut off on mobile devices.
+   - **Fix:** Adjustments were made to ensure the entire calendar, including days of the week and events, fits correctly across all screen sizes.
+
+3. **Text Blending in Event Modal**
+   - **Issue:** Event details in the modal pop-up were difficult to read due to the text blending with the background.
+   - **Fix:** Enhanced the styling of the event modal to improve readability by adjusting the text color and background contrast.
+---
 ## Version 1.9.0 Release Notes
 
 ### Added
