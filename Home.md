@@ -9,6 +9,7 @@ This is the official Link in Bio page. Here you can find links to all important 
 - [Contact](Contact)
 - [Issues](Issues)
 - [Coming Soon](Coming-Soon)
+- [Version Numbers Explained](Version-Numbers-EX)
 
 Feel free to explore and learn more about this project.
 
