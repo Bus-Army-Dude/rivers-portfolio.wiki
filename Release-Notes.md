@@ -1,5 +1,78 @@
 # Release Notes
 
+# v1.11.0 Release Notes
+
+## What Changed
+
+### 1. Settings Page Overhaul
+- **Added:** A new settings page layout with sections for Appearance, Accessibility, and Danger Zone.
+- **Reason:** To improve the organization and usability of the settings page.
+- **Impact:** Users can more easily find and adjust settings related to appearance, accessibility.
+- **How it works:** Settings are divided into clear sections with a modern design inspired by Apple's aesthetics.
+
+### 2. Dark Mode Improvements
+- **Improved:** Dark mode styling across the entire site for better readability and visual consistency.
+- **Reason:** To enhance the dark mode experience and ensure consistency across all pages.
+- **Impact:** Users will notice a more cohesive and visually appealing dark mode throughout the site.
+- **How it works:** Adjustments were made to the color scheme, contrast, and element styling for dark mode.
+
+### 3. Light/Dark Mode Toggle
+- **Added:** An option to switch between light and dark modes on the settings page.
+- **Reason:** To provide users with the flexibility to choose their preferred theme.
+- **Impact:** Users can now toggle between light and dark modes according to their preference.
+- **How it works:** The toggle switch allows users to seamlessly switch between light and dark modes.
+
+### 4. Font Size Adjustment
+- **Added:** An option to adjust the font size on the settings page under Accessibility.
+- **Reason:** To provide users with the ability to customize text size for better readability.
+- **Impact:** Users can now increase or decrease the font size according to their preference.
+- **How it works:** Font size controls allow users to adjust the text size dynamically on the site.
+
+### 5. Reset to Factory Settings
+- **Added:** A Reset to Factory Settings option under the Danger Zone section on the settings page.
+- **Reason:** To give users the ability to revert all settings to their default values easily.
+- **Impact:** Users can reset their settings with a single click, restoring the default configuration.
+- **How it works:** The reset button clears all customized settings and applies the default settings.
+
+### 6. Countdown Timer Enhancements
+- **Improved:** The countdown timer with better centering and alignment of numbers and labels.
+- **Reason:** To improve the visual appeal and readability of the countdown timer, especially on mobile devices.
+- **Impact:** Users will experience a more polished and user-friendly countdown timer.
+- **How it works:** Adjustments were made to the CSS for better alignment and responsiveness.
+
+### 7. Theme Consistency Across Sections
+- **Changed:** All sections of the website were updated to match the existing theme, ensuring consistency in design elements like colors, buttons, and fonts.
+- **Reason:** To create a more cohesive look and feel across the website.
+- **Impact:** All sections, including the FAQ, event calendar, and modals, now reflect the unified website theme for a more polished user experience.
+- **How it works:** The visual style for buttons, headers, modals, and other UI elements was updated to align with the site's established dark mode and aesthetic.
+
+### 8. Responsive Design Improvements
+- **Improved:** The website's design to ensure it fits well on all devices, including mobile, tablet, and desktop.
+- **Reason:** To provide a seamless user experience across different screen sizes and devices.
+- **Impact:** Users will experience a consistent and responsive design, making the website accessible and user-friendly on all devices.
+- **How it works:** Adjustments were made to the CSS and layout to ensure the website is fully responsive.
+
+### 9. Settings Page Access Button
+- **Added:** A button in the top profile section to take users to the settings page.
+- **Reason:** To provide quick and easy access to the settings page.
+- **Impact:** Users can now navigate to the settings page directly from their profile.
+- **How it works:** The button is located in the top profile section and redirects users to the settings page when clicked.
+
+## Bugs Encountered
+
+1. **Settings Save Confirmation**
+   - **Issue:** There was no confirmation message when users saved their settings.
+   - **Fix:** Added a confirmation message to notify users that their settings have been successfully saved.
+
+2. **Dark Mode Toggle Persistence**
+   - **Issue:** The dark mode setting was not persisting across sessions.
+   - **Fix:** Ensured that the dark mode preference is saved and correctly applied when users return to the site.
+
+3. **Font Size Adjustment on Mobile**
+   - **Issue:** Font size adjustments were not applying correctly on mobile devices.
+   - **Fix:** Improved the responsiveness of font size adjustments to work seamlessly across all devices.
+
+---
 # v1.10.1 Release Notes
 
 ## What Changed
