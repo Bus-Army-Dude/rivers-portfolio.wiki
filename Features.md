@@ -22,6 +22,7 @@
 
 ## 5. Profile Section
 - Displays the user's username with a checkmark, bio, and other links.
+- **New:** Added a button in the top profile section to take users to the settings page.
 
 ## 6. Live Weather
 - Displays live weather based on the user's location.
@@ -71,5 +72,17 @@
 ## 17. Event Calendar for Live Streams and Updates
 - Displays important dates for live streams, events, and website updates.
 - Includes details such as time, date, and links to the events.
+
+## 18. Appearance and Theme Consistency
+- **New:** Enhanced appearance and theme consistency across the entire website.
+- **New:** Improved responsiveness to ensure a seamless user experience on all devices.
+
+## 19. Light/Dark Mode Toggle
+- **New:** An option to switch between light and dark modes on the settings page.
+- Allows users to choose their preferred theme.
+
+## 20. Font Size Adjustment
+- **New:** An option to adjust the font size on the settings page under Accessibility.
+- Users can customize text size for better readability.
 
 [Back to Home](Home)
