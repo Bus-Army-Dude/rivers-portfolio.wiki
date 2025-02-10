@@ -62,27 +62,20 @@
 ## 14. Scroll to Top Button
 - A button at the bottom right allows the user to quickly scroll back to the top of the website.
 
-## 15. Cookies Agreement
-- A pop-up displays a cookies agreement.
-
-## 16. FAQ Section
+## 15. FAQ Section
 - A FAQ (Frequently Asked Questions) section answering common queries about the website, content, or technical details.
 - Helps users find answers to common questions quickly.
 
-## 17. Event Calendar for Live Streams and Updates
+## 16. Event Calendar for Live Streams and Updates
 - Displays important dates for live streams, events, and website updates.
 - Includes details such as time, date, and links to the events.
 
-## 18. Appearance and Theme Consistency
+## 17. Appearance and Theme Consistency
 - **New:** Enhanced appearance and theme consistency across the entire website.
 - **New:** Improved responsiveness to ensure a seamless user experience on all devices.
 
-## 19. Light/Dark Mode Toggle
+## 18. Light/Dark Mode Toggle
 - **New:** An option to switch between light and dark modes on the settings page.
 - Allows users to choose their preferred theme.
-
-## 20. Font Size Adjustment
-- **New:** An option to adjust the font size on the settings page under Accessibility.
-- Users can customize text size for better readability.
 
 [Back to Home](Home)
