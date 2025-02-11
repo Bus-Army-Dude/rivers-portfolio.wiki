@@ -9,9 +9,10 @@
 - **Reason:** to let others easily access my products.
 - **Impact:** Users can more easily find products on the merch store.
 - **How it works:** works with the html, css and js to display products into categories and sections
-# v1.11.0 Release Notes
 
 ---
+
+# v1.11.0 Release Notes
 
 ## What Changed
 
