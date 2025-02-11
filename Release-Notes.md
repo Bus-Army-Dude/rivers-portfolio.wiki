@@ -1,6 +1,17 @@
 # Release Notes
 
+# v1.12.0 Release Notes
+
+## What Changed
+
+### 1. Merch Store Added
+- **Added:** A new settings page layout with sections for Appearance, Accessibility, and Danger Zone.
+- **Reason:** to let others easily access my products.
+- **Impact:** Users can more easily find products on the merch store.
+- **How it works:** works with the html, css and js to display products into categories and sections
 # v1.11.0 Release Notes
+
+---
 
 ## What Changed
 
