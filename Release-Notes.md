@@ -1,5 +1,29 @@
 # Release Notes
 
+# v1.13.0 Release Notes
+
+## What Changed
+
+### 1. Accessibility Updates: Toggle Button Focus Outline
+- **Added:** A new option to toggle the blue focus outline that appears on buttons.
+- **Reason:** To provide users with more control over the website's appearance for a cleaner look.
+- **Impact:** Users can enable or disable the focus outline based on their preference, enhancing the visual experience.
+- **How it works:** A toggle will be added under the Accessibility section of the Settings page, and the preference will be saved in localStorage or cookies to persist across sessions.
+
+### 2. Merch Store Page Update: Modernized Layout & Mobile-Friendly Design
+- **Updated:** The Merch Store page with a modern and mobile-responsive design.
+- **Reason:** To improve the usability and visual appeal of the merch store, especially on mobile devices.
+- **Impact:** Users will experience a cleaner, more organized layout when browsing products on both desktop and mobile.
+- **How it works:** The page now features a title on the left with a home button on the right, a categories dropdown, and product containers with sale and stock status ribbons.
+
+### 3. General Maintenance & Performance Updates
+- **Improved:** Performance optimizations and minor bug fixes across the website.
+- **Reason:** To enhance the overall user experience and ensure smooth operation.
+- **Impact:** Users will notice faster loading times and a more stable browsing experience.
+- **How it works:** Various backend optimizations and fixes were applied to resolve known issues and improve site performance.
+
+---
+
 # v1.12.0 Release Notes
 
 ## What Changed
