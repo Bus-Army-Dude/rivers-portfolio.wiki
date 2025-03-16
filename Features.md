@@ -24,19 +24,16 @@
 - Displays the user's username with a checkmark, bio, and other links.
 - **New:** Added a button in the top profile section to take users to the settings page.
 
-## 6. Live Weather
-- Displays live weather based on the user's location.
-
-## 7. Tech Information Section
+## 6. Tech Information Section
 - Lists products and tech information for:
   - iPhone 16 Pro
   - Apple Watch Ultra 2
   - 2023 Mac Mini M2
 
-## 8. Disabilities Section
+## 7. Disabilities Section
 - Contains links to websites explaining specific disabilities.
 
-## 9. Version Information Section
+## 8. Version Information Section
 - Displays the following information:
   - Version
   - Build
@@ -44,38 +41,47 @@
   - Current Date and Time
   - Page refresh timer
 
-## 10. Copyright and Legal Notices
+## 9. Copyright and Legal Notices
 - **Copyright Notice**: Displays the copyright year and "Bus Army Dude."
 - **Legal Message**: Displays the following text: "This content is protected by a watermark. Unauthorized use is prohibited."
 
-## 11. Image Protection
+## 10. Image Protection
 - Prevents images from being saved.
 
-## 12. Print Protection
+## 11. Print Protection
 - Shows a blank screen when attempting to print the page.
 
-## 13. User Interaction Restrictions
+## 12. User Interaction Restrictions
 - **Right-click prevention**: Disables right-clicking.
 - **Drag-and-drop prevention**: Disables drag-and-drop.
 - **Text selection prevention**: Disables text selection.
 
-## 14. Scroll to Top Button
+## 13. Scroll to Top Button
 - A button at the bottom right allows the user to quickly scroll back to the top of the website.
 
-## 15. FAQ Section
+## 14. FAQ Section
 - A FAQ (Frequently Asked Questions) section answering common queries about the website, content, or technical details.
 - Helps users find answers to common questions quickly.
 
-## 16. Event Calendar for Live Streams and Updates
+## 15. Event Calendar for Live Streams and Updates
 - Displays important dates for live streams, events, and website updates.
 - Includes details such as time, date, and links to the events.
 
-## 17. Appearance and Theme Consistency
+## 16. Appearance and Theme Consistency
 - **New:** Enhanced appearance and theme consistency across the entire website.
 - **New:** Improved responsiveness to ensure a seamless user experience on all devices.
 
-## 18. Light/Dark Mode Toggle
+## 17. Light/Dark Mode Toggle
 - **New:** An option to switch between light and dark modes on the settings page.
 - Allows users to choose their preferred theme.
+
+## 18. Business Information Section
+- **New:** Added a section with detailed business information:
+  - **Business Name**
+  - **Contact Email**
+  - **User’s Timezone** (business hours are now displayed in the user's local timezone)
+  - **Business Hours** (in the user's local timezone, default in EDT)
+  - **Holiday & Special Hours**
+  - **Business Status** (Open or Closed)
 
 [Back to Home](Home)
