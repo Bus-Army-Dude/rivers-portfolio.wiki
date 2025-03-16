@@ -1,4 +1,40 @@
 # Release Notes
+# Release Notes for v1.13.1
+**Date:** March 16, 2025
+
+## What Changed:
+In version v1.13.1, we’ve added the **Business Information** section, which includes the following features:
+
+1. **Business Name:** Displays the name of the business.
+2. **Contact Email:** A field showing the business contact email for inquiries.
+3. **User’s Timezone:** Automatically detects and displays the user's local timezone.
+4. **Business Hours:** The business hours are now displayed according to the user's local timezone, with default hours in **EDT (Eastern Daylight Time)**.
+5. **Holiday & Special Hours:** Special hours and holiday settings are now available.
+6. **Business Status:** The system shows whether the business is **Open** or **Closed** based on the current time and business hours.
+
+### Reason for Addition:
+This feature was added to enhance user experience by providing accurate business details, timezone-specific business hours, and easy access to contact information. It will help users know when the business is open and when it has special hours or holidays, based on their local timezone.
+
+### How It Affects Users:
+- **Timezone-based Business Hours:** The display of business hours is now adjusted to the user's local timezone, providing more relevant information without the need for manual conversions.
+- **Holiday & Special Hours:** Users will see any special hours or holiday closings that apply to the business. This ensures users are informed of changes to regular operating hours.
+- **Status:** Users will always know if the business is currently open or closed based on the system’s time calculation, which uses the user’s local time.
+
+### Detailed Changes:
+- The **Business Information** section now dynamically updates the **business hours** based on the user's timezone.
+- If a user is in a timezone different from EDT, the displayed business hours will adjust automatically.
+- A **status indicator** will show "Open" or "Closed" based on the current time relative to business hours.
+- **Holidays and Special Hours** can now be set, and the website will display them accordingly, ensuring users are aware of any changes in business operations for a given day.
+
+## Impact on the System:
+- **Time Zone Sensitivity:** The user's time zone is now taken into account when displaying business hours, ensuring that business times are relevant to their location.
+- **Dynamic Updates:** The status of the business (Open/Closed) updates in real-time, offering the user the most up-to-date information based on the current time and special hours.
+
+---
+
+End of Release Notes
+
+---
 
 # v1.13.0 Release Notes
 
@@ -21,7 +57,9 @@
 - **Reason:** To enhance the overall user experience and ensure smooth operation.
 - **Impact:** Users will notice faster loading times and a more stable browsing experience.
 - **How it works:** Various backend optimizations and fixes were applied to resolve known issues and improve site performance.
+---
 
+End of Release Notes
 ---
 
 # v1.12.0 Release Notes
