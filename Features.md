@@ -84,4 +84,22 @@
   - **Holiday & Special Hours**
   - **Business Status** (Open or Closed)
 
+## 19. Merchandise Store Section
+- **New:** Added a merchandise store section where users can view products:
+  - Product images
+  - Product names, descriptions, prices
+  - Tags for in-stock, out-of-stock, low-stock
+  - No shopping cart—direct link to external product websites.
+
+## 20. Legal & Privacy Sections
+- **Privacy Policy**: Added a privacy policy page to explain how user data is handled.
+- **Terms of Service**: Includes the website’s terms of use for legal compliance.
+- **Accessibility Statement**: Added a statement detailing accessibility efforts and features.
+
+## 21. Focus Outline Disable Toggle
+- **New:** A toggle under the **Accessibility** section in settings to enable or disable the focus outline for users who prefer a cleaner look or need clearer navigation cues.
+
+## 22. Live Chat Feature
+- **New:** Integrated **Tawk.to** for live chat support, allowing real-time communication with users.
+
 [Back to Home](Home)
