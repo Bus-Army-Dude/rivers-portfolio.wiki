@@ -1,3 +1,158 @@
+# v1.14.0 Release Notes
+
+## What Changed
+
+### 1. Theme Consistency Updates Across Pages
+- **Updated:** Complete visual overhaul of Home, Settings, and Merchandise pages
+- **Reason:** To establish a consistent, professional design language across the entire website
+- **Impact:** Users will experience a more cohesive and polished interface
+- **How it works:**
+  - Standardized component styling:
+    - Border radius (16px for containers, 8px for elements)
+    - Consistent shadow effects (0 8px 20px var(--shadow-color))
+    - Left border accents (4px solid var(--accent-color))
+    - Hover animations and transitions
+  - Typography improvements:
+    - Headers: Inter font family
+    - Body text: Roboto font family
+    - Standardized font sizes and weights
+  - Layout standardization:
+    - Consistent 15px gap between elements
+    - 20px padding for containers
+    - Uniform spacing metrics
+  - Theme-consistent colors using CSS variables:
+    - --content-bg for backgrounds
+    - --text-color for text
+    - --accent-color for highlights
+    - --hover-color for interactions
+    - --shadow-color for depth
+
+### 2. DateTime Format Standardization
+- **Updated:** Comprehensive datetime display standardization
+- **Reason:** To eliminate timezone confusion and ensure consistent time representation
+- **Impact:** Users will see uniform datetime information across all pages
+- **How it works:**
+  - Implemented UTC-based format:
+    - YYYY: Four-digit year
+    - MM: Two-digit month (01-12)
+    - DD: Two-digit day (01-31)
+    - HH: 24-hour format (00-23)
+    - MM: Minutes (00-59)
+    - SS: Seconds (00-59)
+  - Added clear format labels
+  - Updated display locations:
+    - Page headers
+    - User profiles
+    - Activity logs
+    - System information
+    - Settings panels
+    - Status indicators
+
+### 3. Back to Top Button Enhancement
+- **Updated:** Complete redesign and repositioning of the back-to-top button
+- **Reason:** To improve accessibility and maintain theme consistency
+- **Impact:** Users will have easier access to page navigation
+- **How it works:**
+  - Positioning:
+    - Fixed position on left side
+    - 20px from bottom
+    - 20px from left edge
+  - Visual updates:
+    - Changed from circular to square with 8px border radius
+    - Added 4px left border accent
+    - Implemented theme-matched background colors
+    - Added hover state animations
+  - Technical improvements:
+    - Z-index: 1000 for proper layering
+    - Smooth transition effects
+    - Enhanced visibility triggers
+    - Improved touch targets for mobile
+    - Added keyboard accessibility
+
+### 4. Home Page Specific Updates
+- **Updated:** Complete restructuring of home page elements
+- **Reason:** To improve user experience and content organization
+- **Impact:** Users will find information more easily and enjoy a more polished interface
+- **How it works:**
+  - Navigation improvements:
+    - Enhanced header styling
+    - Better button placement
+    - Clearer section differentiation
+  - Content organization:
+    - Standardized card layouts
+    - Improved spacing between sections
+    - Better mobile responsiveness
+    - Enhanced content hierarchy
+
+### 5. Settings Page Enhancements
+- **Updated:** Comprehensive settings page reorganization
+- **Reason:** To improve settings accessibility and user control
+- **Impact:** Users will find settings easier to locate and modify
+- **How it works:**
+  - Layout improvements:
+    - New card-based design
+    - Better category organization
+    - Enhanced section headers
+    - Improved form controls
+  - Accessibility updates:
+    - Better keyboard navigation
+    - Enhanced screen reader support
+    - Improved focus indicators
+    - Clear section labeling
+
+### 6. Merchandise Page Modernization
+- **Updated:** Complete overhaul of the merchandise page
+- **Reason:** To enhance shopping experience and product presentation
+- **Impact:** Users will enjoy a more intuitive and visually appealing shopping interface
+- **How it works:**
+  - Product grid updates:
+    - Enhanced card design
+    - Improved image containers
+    - Better product information layout
+    - Sale and stock status indicators
+  - Filter improvements:
+    - Enhanced category organization
+    - Better search functionality
+    - Improved sort controls
+    - More intuitive filter toggles
+
+### 7. Cross-Browser and Device Compatibility
+- **Updated:** Enhanced support across different platforms
+- **Reason:** To ensure consistent experience regardless of device or browser
+- **Impact:** Users will experience the same high-quality interface across all devices
+- **How it works:**
+  - Responsive design improvements:
+    - Mobile-first approach
+    - Tablet optimization
+    - Desktop enhancements
+    - Touch-friendly interfaces
+  - Browser compatibility:
+    - Chrome optimizations
+    - Firefox compatibility
+    - Safari improvements
+    - Edge support
+
+### 8. Performance Optimizations
+- **Updated:** Various performance improvements
+- **Reason:** To enhance site speed and responsiveness
+- **Impact:** Users will experience faster loading times and smoother interactions
+- **How it works:**
+  - Code optimizations:
+    - Reduced CSS complexity
+    - Improved selector specificity
+    - Enhanced animation performance
+    - Better resource loading
+  - Technical improvements:
+    - Reduced layout shift
+    - Optimized render timing
+    - Enhanced transition effects
+    - Improved memory usage
+---
+
+End of Release Notes
+
+---
+
 # Release Notes
 # Release Notes for v1.13.1
 **Date:** March 16, 2025
